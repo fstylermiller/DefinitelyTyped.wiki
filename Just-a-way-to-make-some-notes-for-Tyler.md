@@ -56,6 +56,6 @@ SyntaxError: Unexpected token ] in JSON at position 126
 
 # Thank you for the feedback!
 
-Hey, I'm not sure why Issues were disabled. They have since been enabled. Thanks for the feedback, what I've got was just thrown together yesterday after work. As usual, there is always a lot more to be done. I took the base types from [here](https://github.com/evgsil/react-vis-typings/blob/master/react-vis.d.ts) and had been combing through it to fit DefinitelyTyped PR standards. I agree with you that it's probably best to run the script that auto-generates the types going forward.
+Hey, I'm not sure why Issues were disabled. They have since been enabled. Thanks for the feedback, what I've got was just thrown together yesterday after work. As usual, there is always a lot more to be done. I took the base types from [here](https://github.com/evgsil/react-vis-typings/blob/master/react-vis.d.ts) and had been combing through it to fit DefinitelyTyped PR standards. That file is what we sourced in our project. I agree with you that it's probably best to run the script that auto-generates the types going forward.
 
 I'm not yet sure where the first error comes from, looks like something inside the react types? I've seen the second one trying to lint and have not yet been able to grok that one. I'll be able to take another crack at this when I get off work.
